@@ -1,0 +1,49 @@
+FORMAT ILLUSTRATION ONLY — not current news. Placeholder brackets are not sent by code.
+
+[1/3] 📰 *DAILY AI & TECH BRIEF* | {run date}
+
+🔥 *TOP NEWS (Last 24h)*
+1. *{fetched headline}*: {Gemini's short evidence-based summary}
+🔗 {original fetched URL}
+
+🚀 *NEW RELEASES TODAY*
+• *{confirmed release name}*: {what it does and why it matters}
+🔗 {original fetched URL}
+
+[2/3] ⭐ *TOP 10 GITHUB REPOS*
+GitHub Trending daily
+1. *{owner/repo}* | ⭐ {observed stars} | {observed language}
+{Short description supported by the repository description}
+{observed stars today, or “Listed on GitHub Trending today”}
+🔗 {original repository URL}
+[Entries 2–10 follow the same layout.]
+
+[3/3] 🧠 *AI INSIGHT OF THE DAY*
+{New practical technique from a collected source, with a short example}
+🔗 {original source URL}
+
+💡 *Try today:* {one grounded action}
+
+Actual no-news section example:
+🔥 *TOP NEWS (Last 24h)*
+No major news in fetched sources.
+
+
+CONCRETE QUIET-DAY EXAMPLE (illustrative, not a live run):
+
+[1/1] 📰 *DAILY AI & TECH BRIEF* | 07 Dec 2026
+
+🔥 *TOP NEWS (Last 24h)*
+No major news in fetched sources.
+
+🚀 *NEW RELEASES TODAY*
+No confirmed new releases in fetched sources.
+
+⭐ *TOP 10 GITHUB REPOS*
+Repositories unavailable
+Repository sources unavailable today.
+
+🧠 *AI INSIGHT OF THE DAY*
+No fresh, non-repeated insight available today.
+
+⚠️ Partial coverage: GitHub Trending and Search
